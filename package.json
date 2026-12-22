@@ -1,0 +1,64 @@
+{
+  "name": "loom-toolkit",
+  "version": "0.2.0",
+  "description": "An extensible developer toolbox CLI with built-in Jenkins and workspace modules, interactive TUI, and a plugin system.",
+  "type": "module",
+  "bin": {
+    "loom": "bin/loom.js",
+    "gtw": "bin/gtw.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./core": "./src/core/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "docs",
+    "loomrc.example.json",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/loom.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "execa": "^9.5.1",
+    "prompts": "^2.4.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yo-wjf/loom-toolkit.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "cli",
+    "jenkins",
+    "developer-tools",
+    "tui",
+    "nodejs",
+    "terminal-ui",
+    "workspace-management",
+    "git-workflow",
+    "plugin-system",
+    "ai-tools"
+  ],
+  "homepage": "https://github.com/yo-wjf/loom-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/yo-wjf/loom-toolkit/issues"
+  },
+  "author": "yo-wjf"
+}

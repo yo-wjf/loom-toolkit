@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "modules": {
+    "jenkins": {
+      "url": "https://jenkins.example.com",
+      "user": "your-username",
+      "token": "your-jenkins-api-token",
+      "ui": {
+        "favorites": [],
+        "recent": []
+      }
+    },
+    "workspace": {
+      "worktreeRoot": "~/Documents/workspace/worktree",
+      "defaultBranch": "main",
+      "editor": "",
+      "terminal": "",
+      "initCmd": "",
+      "cloneUrls": ["https://git.example.com/your-group"],
+      "summaryPromptFile": ""
+    }
+  },
+  "plugins": []
+}

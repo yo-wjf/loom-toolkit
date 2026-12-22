@@ -1,0 +1,17 @@
+node_modules/
+*.log
+*.bak
+.DS_Store
+coverage/
+.vscode/
+.idea/
+
+# local loom config / credentials (real config lives in ~/.loomrc)
+loomrc.json
+loomrc.local.json
+.loomrc
+.loomrc.json
+.env
+.env.*
+*.pem
+*.key
