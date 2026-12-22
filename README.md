@@ -80,7 +80,7 @@ loom --help
    loom jk stop demo-app --yes       # stop a running build
    ```
 
-### Workspace (`loom ws ...`, formerly `gtw`)
+### Workspace 
 
 ```bash
 loom ws init                                       # interactive config → ~/.loomrc
